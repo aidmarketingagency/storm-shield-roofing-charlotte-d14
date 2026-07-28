@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aidmarketingagency.github.io/storm-shield-roofing-charlotte-d14/sitemap.xml
